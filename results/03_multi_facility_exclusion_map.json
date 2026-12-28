@@ -1,0 +1,134 @@
+{
+  "timestamp_utc": "2026-12-28T01:02:01.090407+00:00",
+  "sector_a_born_infeld_facilities": [
+    {
+      "facility": "GSI ESR U^91+ 1s Lamb shift (9.0 eV 95% CL)",
+      "q2_regime": "static bound-state (E ~ 50 E_S)",
+      "b_min_over_es": 6767.6,
+      "lambda_bi_mev": 76.38
+    },
+    {
+      "facility": "FAIR U+U (dT_e+ = 5 keV)",
+      "q2_regime": "static supercritical (E_pk ~ 1022 E_S)",
+      "b_min_over_es": 7547.0,
+      "lambda_bi_mev": 80.65
+    },
+    {
+      "facility": "FAIR U+U (dT_e+ = 1 keV)",
+      "q2_regime": "static supercritical (E_pk ~ 1022 E_S)",
+      "b_min_over_es": 16942.3,
+      "lambda_bi_mev": 120.84
+    },
+    {
+      "facility": "FAIR Cm+Cm (dT_e+ = 5 keV)",
+      "q2_regime": "static supercritical (E_pk ~ 1002 E_S)",
+      "b_min_over_es": 8327.3,
+      "lambda_bi_mev": 84.72
+    },
+    {
+      "facility": "FAIR Cm+Cm (dT_e+ = 1 keV)",
+      "q2_regime": "static supercritical (E_pk ~ 1002 E_S)",
+      "b_min_over_es": 18757.9,
+      "lambda_bi_mev": 127.15
+    },
+    {
+      "facility": "SLAC E-320 (13 GeV e- + 10 TW laser, chi_e ~ 1)",
+      "q2_regime": "crossed laser-beam (chi_e ~ 1, E_lab << E_S)",
+      "b_min_over_es": null,
+      "lambda_bi_mev": null,
+      "note": "Probes nonlinear Compton & Breit-Wheeler Schwinger tunneling (chi_e ~ 1); insensitive to static b >> 10 E_S."
+    },
+    {
+      "facility": "LUXE DESY (16.5 GeV e- + 300 TW laser, chi_e ~ 3-5)",
+      "q2_regime": "crossed laser-beam (chi_e ~ 5, all-orders SFQED)",
+      "b_min_over_es": null,
+      "lambda_bi_mev": null,
+      "note": "Probes non-perturbative Ritus-Narozhny breakdown & ALP/mCP production; static BI reach << FAIR."
+    },
+    {
+      "facility": "ATLAS/CMS LHC Pb-Pb light-by-light (Ellis+17 PRL)",
+      "q2_regime": "on-shell high-q^2 photons (m_gg = 5-100 GeV)",
+      "b_min_over_es": 11600000000.0,
+      "lambda_bi_mev": 100000.0,
+      "note": "Rules out Lorentz-invariant high-q^2 Born-Infeld up to Lambda_BI >= 100 GeV (>10^3x above FAIR)."
+    }
+  ],
+  "sector_b_yukawa_x17_comparison": [
+    {
+      "m_phi_mev": 0.1,
+      "king_plot_ca_95cl": 3.1e-12,
+      "uu_dT_per_alpha5_kev": 8665.3,
+      "uu_fair_1kev_bound": 0.0001154,
+      "cmcm_dT_per_alpha5_kev": 9702.9,
+      "cmcm_fair_1kev_bound": 0.0001031,
+      "cmcm_over_king_ratio": 33258064.5
+    },
+    {
+      "m_phi_mev": 1.0,
+      "king_plot_ca_95cl": 4.94e-11,
+      "uu_dT_per_alpha5_kev": 7232.5,
+      "uu_fair_1kev_bound": 0.0001383,
+      "cmcm_dT_per_alpha5_kev": 8222.5,
+      "cmcm_fair_1kev_bound": 0.0001216,
+      "cmcm_over_king_ratio": 2461538.5
+    },
+    {
+      "m_phi_mev": 5.0,
+      "king_plot_ca_95cl": 9.4e-10,
+      "uu_dT_per_alpha5_kev": 4016.3,
+      "uu_fair_1kev_bound": 0.000249,
+      "cmcm_dT_per_alpha5_kev": 4707.3,
+      "cmcm_fair_1kev_bound": 0.0002124,
+      "cmcm_over_king_ratio": 225957.4
+    },
+    {
+      "m_phi_mev": 10.0,
+      "king_plot_ca_95cl": 3.65e-09,
+      "uu_dT_per_alpha5_kev": 2336.6,
+      "uu_fair_1kev_bound": 0.000428,
+      "cmcm_dT_per_alpha5_kev": 2777.5,
+      "cmcm_fair_1kev_bound": 0.00036,
+      "cmcm_over_king_ratio": 98630.1
+    },
+    {
+      "m_phi_mev": 16.7,
+      "king_plot_ca_95cl": 1.01e-08,
+      "uu_dT_per_alpha5_kev": 1307.5,
+      "uu_fair_1kev_bound": 0.0007648,
+      "uu_x17_shift_ev_at_1e7": 0.131,
+      "cmcm_dT_per_alpha5_kev": 1566.7,
+      "cmcm_fair_1kev_bound": 0.0006383,
+      "cmcm_x17_shift_ev_at_1e7": 0.157,
+      "cmcm_over_king_ratio": 63198.0
+    },
+    {
+      "m_phi_mev": 30.0,
+      "king_plot_ca_95cl": 3.2e-08,
+      "uu_dT_per_alpha5_kev": 523.9,
+      "uu_fair_1kev_bound": 0.001909,
+      "cmcm_dT_per_alpha5_kev": 627.3,
+      "cmcm_fair_1kev_bound": 0.001594,
+      "cmcm_over_king_ratio": 49812.5
+    },
+    {
+      "m_phi_mev": 100.0,
+      "king_plot_ca_95cl": 3.42e-07,
+      "uu_dT_per_alpha5_kev": 21.0,
+      "uu_fair_1kev_bound": 0.04758,
+      "cmcm_dT_per_alpha5_kev": 23.1,
+      "cmcm_fair_1kev_bound": 0.04328,
+      "cmcm_over_king_ratio": 126549.7
+    }
+  ],
+  "x17_summary": {
+    "m_phi_mev": 16.7,
+    "king_plot_ca_95cl": 1.01e-08,
+    "uu_dT_per_alpha5_kev": 1307.5,
+    "uu_fair_1kev_bound": 0.0007648,
+    "uu_x17_shift_ev_at_1e7": 0.131,
+    "cmcm_dT_per_alpha5_kev": 1566.7,
+    "cmcm_fair_1kev_bound": 0.0006383,
+    "cmcm_x17_shift_ev_at_1e7": 0.157,
+    "cmcm_over_king_ratio": 63198.0
+  }
+}

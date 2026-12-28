@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "All-Orders Non-Perturbative Strong-Field QED and Open-Quantum Fano-Keldysh Supercritical Vacuum Decay in Heavy-Ion Collisions",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "<p>Upgrades kinetic-balanced two-center finite-nucleus Dirac and machine-unitary Crank-Nicolson TD-Dirac solvers to all-orders strong-field QED (exact Gauss-Laguerre Uehling VP, higher-order Wichmann-Kroll VP, and Flambaum-Ginges electric and magnetic radiative self-energy, benchmarked to 0.2%-5.6% on Au^78+ and U^91+) and formulates supercritical vacuum decay as an open-quantum Fano-Keldysh process.</p><ul><li><b>All-Orders QED &amp; Soff-Greiner Cancellation:</b> Across Pb+Pb, Th+Th, U+U, U+Cm, and Cm+Cm, repulsive Wichmann-Kroll (+0.23 to +0.49 keV) and self-energy (+4.81 to +10.14 keV) cancel 70.7%-79.1% of attractive Uehling polarization (-6.38 to -15.05 keV), yielding modest net diving shifts (+0.211 fm in U+U, robust across +/-20% systematics) while showing naive local Euler-Heisenberg fails with the wrong sign (+14.97 vs -12.18 keV).</li><li><b>Open-Quantum Vacuum-Decay Purity &amp; Entanglement:</b> Exact unitary TD-Dirac evolution (norm drift <= 1.3e-13, O(dt^2) convergence) tracks reduced 1s_sigma purity collapse Tr(rho^2), von Neumann &amp; Renyi-2 e+e- entanglement entropies, and Wootters Bell-pair concurrence: subcritical Pb+Pb stays pure (P = 0.9998), U+U (Gamma_spont = 1.554 keV, T_Bell = 293.5 zs) surges 6.41x in yield and 4.50x in S_vN (+2.89% all-orders QED boost), and Cm+Cm (Gamma_spont = 8.675 keV, T_Bell = 52.6 zs) surges 9.88x with purity collapsing to 0.739, S_vN = 0.431 nats (62% of ln 2), concurrence C = 0.723, and +44.0% non-Markovian Gamow-edge deviation.</li><li><b>Multi-Facility Exclusion Map:</b> FAIR 1 keV positron spectroscopy reaches causal Born-Infeld fields b > 16,942 E_S (Lambda_BI > 120.8 MeV) in U+U and 18,758 E_S (127.2 MeV) in Cm+Cm in the unique static q^2 ~ 0, E ~ 1000 E_S regime (vs LHC Pb-Pb Lambda_BI >= 100 GeV for high-q^2 photons), while showing optical-clock King plots beat FAIR by >5e4x on light Yukawa bosons and ATOMKI X17 (16.7 MeV, |alpha_5|=1e-7) shifts T_e+ by only +0.13-0.16 eV.</li></ul>",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "keywords": [
+      "strong-field QED",
+      "supercritical vacuum decay",
+      "Wichmann-Kroll",
+      "Uehling vacuum polarization",
+      "radiative self-energy",
+      "Born-Infeld electrodynamics",
+      "open quantum systems",
+      "Fano-Keldysh",
+      "electron-positron entanglement",
+      "heavy-ion collisions",
+      "FAIR GSI",
+      "LUXE",
+      "X17 boson"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open"
+  }
+}
